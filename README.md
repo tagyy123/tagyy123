@@ -1,10 +1,8 @@
 ## Hi, I'm Tanmay
 
-I'm ENTC Student at PRPPCEM, Amravati, India
-Full stack Developer with AI
-Interested in AI and Tech
-# 💫 About Me:
-## Hi, I'm Tanmay<br><br>I'm ENTC Student at PRPPCEM, Amravati, India<br>Full stack Developer with AI<br>Interested in AI and Tech<br>
+
+# 💫 About me 
+<br><br>I'm ENTC Student at PRPPCEM, Amravati, India<br>Full stack Developer with AI<br>Interested in AI and Tech<br>
 
 
 ## 🌐 Socials:
